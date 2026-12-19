@@ -733,3 +733,34 @@ test('estimateCost falls back bidirectionally between gemini-<name> and gemini-4
   assert.equal(estimateCost(oneMInput('Gemini Carbon (High)'), officialRates), 4);
   assert.equal(estimateCost(oneMInput('Gemini Carbon (High)'), quotaRates), 12);
 });
+
+test('PR #765: parseOfficialPricing strips inline storage prices and excludes non-chat Gemini families', () => {
+  const md = [
+    '## Gemini 3.5 Flash-Lite {#gemini-3.5-flash-lite}',
+    'Standard',
+    '<table><tbody>',
+    '<tr><th>Input price</th><th>Free</th><th>$0.30 (text / image / video / audio)</th></tr>',
+    '<tr><td>Output price</td><td>Free</td><td>$2.50</td></tr>',
+    '<tr><td>Context caching price</td><td>Not available</td><td>$0.03 $1.00 / 1,000,000 tokens per hour (storage price)</td></tr>',
+    '</tbody></table>',
+    '',
+    '## Gemini Nano Banana 3 {#gemini-nano-banana-3}',
+    'Standard',
+    '<table><tbody>',
+    '<tr><th>Input price</th><th>Not available</th><th>$1.50</th></tr>',
+    '<tr><td>Output price</td><td>Not available</td><td>$7.50</td></tr>',
+    '<tr><td>Context caching price</td><td>Not available</td><td>$0.15</td></tr>',
+    '</tbody></table>',
+    '',
+    '## Gemini Decision 2 {#gemini-decision-2}',
+    'Standard',
+    '<table><tbody>',
+    '<tr><th>Input price</th><th>Free</th><th>$0.10</th></tr>',
+    '<tr><td>Output price</td><td>Free</td><td>$0.10</td></tr>',
+    '<tr><td>Context caching price</td><td>Free</td><td>$0.01</td></tr>',
+    '</tbody></table>'
+  ].join('\n');
+  const rates = parseOfficialPricing(md, '2026-12-19');
+  assert.deepEqual(rates.map(r => r.model), ['gemini-3.5-flash-lite']);
+  assert.deepEqual({ input: rates[0].input, output: rates[0].output, cache: rates[0].cache }, { input: 0.3, output: 2.5, cache: 0.03 });
+});
