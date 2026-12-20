@@ -327,6 +327,14 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 
 ## Changelog
 
+### v2.21.0-beta.17
+
+**Neue Funktionen**
+- **subagents** Optionale Einstellungen (standardmäßig aus) hinzugefügt, um alle aktivierten Dropdown-Modelle des Kontos für native Subagenten und Workflows freizugeben und die Stufen `flash_lite`, `flash` und `pro` über das integrierte Kontingent anzupassen
+
+**Fehlerbehebungen**
+- **models** Ältere „Gemini 4 X“- und aktuelle „Gemini X“-Modellnamen in Übersicht, Anfragen, Preisen und Filtern zu einem gemeinsamen Eintrag zusammengeführt (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Neue Funktionen**
@@ -347,6 +355,9 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 - **accounts** Übernahme derselben Zuordnung für Free-Tier-Prüfungen und Kontokompatibilität (PR #762)
 - **hooks** Automatische Deaktivierung des Aufwach-Hooks bei abgeschalteten externen Subagenten, um unnötige Node-Starts bei regulären MCP-Aufrufen zu vermeiden (#757)
 - **i18n** Unterstützung der offiziellen mehrsprachigen Antigravity-2.42.0-Labels für Bearbeitungsdauer und das Ausblenden lokaler Rechnernamen in der Seitenleiste
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 - **preview** Fehler in der Office-Vorschau bei nicht maskiertem `>` in Dokumentattributen behoben (PR #730)
 - **wsl** Fehlerhafte Zuordnung von WSL-Laufwerkseinbindungen ohne Optionstrennzeichen behoben (PR #737)
 - **update** Ungültige Versionsangaben werden beim Versionsvergleich nicht mehr als gültige Reihenfolge gewertet (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 

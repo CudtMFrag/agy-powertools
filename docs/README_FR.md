@@ -327,6 +327,14 @@ Les extensions ci-dessous sont maintenues et publiées indépendamment par des a
 
 ## Historique des versions
 
+### v2.21.0-beta.17
+
+**Nouveautés**
+- **subagents** Ajout d'options désactivées par défaut pour ouvrir tous les modèles activés du menu aux sous-agents natifs et workflows, et personnaliser les paliers `flash_lite`, `flash` et `pro` avec votre quota Antigravity intégré
+
+**Corrections**
+- **models** Fusion des noms de modèles anciens « Gemini 4 X » et actuels « Gemini X » en une seule entrée dans Aperçu, Requêtes, Tarifs et les filtres (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Nouveautés**
@@ -347,6 +355,9 @@ Les extensions ci-dessous sont maintenues et publiées indépendamment par des a
 - **accounts** Application de la même correspondance aux vérifications de compatibilité des comptes et de niveau gratuit (PR #762)
 - **hooks** Désactivation automatique du crochet de réveil lorsque les sous-agents externes sont désactivés pour éviter les lancements Node inutiles sur les appels MCP (#757)
 - **i18n** Compatibilité avec les libellés officiels multilingues d'Antigravity 2.42.0 pour la durée de travail et le masquage du sous-titre local dans la barre latérale
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ Les extensions ci-dessous sont maintenues et publiées indépendamment par des a
 - **preview** Correction de l'échec de l'aperçu Office lorsque des attributs contiennent un `>` non échappé (PR #730)
 - **wsl** Correction de l'analyse des points de montage WSL sans séparateur d'options après la racine du lecteur (PR #737)
 - **update** Correction des comparaisons de versions pour ne plus valider les chaînes invalides (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 

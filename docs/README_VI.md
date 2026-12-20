@@ -327,6 +327,14 @@ Các tiện ích dưới đây do tác giả cộng đồng duy trì và phát h
 
 ## Lịch sử phiên bản
 
+### v2.21.0-beta.17
+
+**Tính năng mới**
+- **subagents** Thêm tùy chọn (mặc định tắt) mở toàn bộ mô hình đang bật trong danh sách tài khoản cho tác nhân con gốc và quy trình làm việc, đồng thời tùy chỉnh ánh xạ mức `flash_lite`, `flash` và `pro` bằng hạn mức Antigravity sẵn có
+
+**Sửa lỗi**
+- **models** Gộp tên mô hình cũ "Gemini 4 X" và tên mới "Gemini X" thành một mục thống nhất trong Tổng quan, Yêu cầu, Bảng giá và bộ lọc (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Tính năng mới**
@@ -347,6 +355,9 @@ Các tiện ích dưới đây do tác giả cộng đồng duy trì và phát h
 - **accounts** Áp dụng cùng quy tắc khớp tên cho kiểm tra gói miễn phí và khả năng hỗ trợ mô hình của tài khoản (PR #762)
 - **hooks** Tự động tắt hook đánh thức khi tắt tác nhân phụ ngoài để tránh khởi chạy thừa Node trong các lệnh gọi MCP thông thường (#757)
 - **i18n** Tương thích với nhãn thời lượng xử lý đa ngôn ngữ chính thức của Antigravity 2.42.0 và ẩn phụ đề máy cục bộ trên thanh bên
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ Các tiện ích dưới đây do tác giả cộng đồng duy trì và phát h
 - **preview** Sửa lỗi xem trước Office khi thuộc tính tài liệu chứa ký tự `>` chưa thoát (PR #730)
 - **wsl** Sửa lỗi phân tích điểm gắn ổ đĩa WSL khi thiếu dấu phân tách tùy chọn sau gốc ổ đĩa (PR #737)
 - **update** Sửa lỗi so sánh phiên bản xử lý nhầm chuỗi không hợp lệ thành thứ tự hợp lệ (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 

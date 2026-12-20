@@ -327,6 +327,14 @@ Aşağıdaki uzantılar topluluk yazarları tarafından bağımsız olarak geli�
 
 ## Sürüm Notları
 
+### v2.21.0-beta.17
+
+**Yeni Özellikler**
+- **subagents** Hesap seçicisindeki tüm etkin modelleri yerel alt ajanlara ve iş akışlarına açmak ve `flash_lite`, `flash` ile `pro` kademelerini yerleşik Antigravity kotanızla özelleştirmek için isteğe bağlı ayarlar eklendi (varsayılan kapalı)
+
+**Hata Düzeltmeleri**
+- **models** Eski "Gemini 4 X" ve güncel "Gemini X" model adları Özet, İstekler, Fiyatlar ve filtrelerde tek bir model altında birleştirildi (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Yeni Özellikler**
@@ -347,6 +355,9 @@ Aşağıdaki uzantılar topluluk yazarları tarafından bağımsız olarak geli�
 - **accounts** Aynı eşleştirme ücretsiz hesap korumalarına ve hesap model uyumluluk kontrollerine uygulandı (PR #762)
 - **hooks** Harici alt ajanlar kapalıyken uyandırma kancası otomatik devre dışı bırakılarak normal MCP çağrılarındaki gereksiz Node başlatmaları önlendi (#757)
 - **i18n** Antigravity 2.42.0 resmi çok dilli çalışma süresi etiketleri ve kenar çubuğu yerel bilgisayar alt başlığı gizleme desteği eklendi
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ Aşağıdaki uzantılar topluluk yazarları tarafından bağımsız olarak geli�
 - **preview** Tırnak içindeki özniteliklerde kaçışsız `>` bulunduğunda Office önizleme hatası düzeltildi (PR #730)
 - **wsl** Sürücü kökünden sonra ayırıcı gelmediğinde WSL bağlama ayrıştırma hatası düzeltildi (PR #737)
 - **update** Geçersiz sürüm dizelerinin geçerli sıralama sayılması düzeltildi (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 

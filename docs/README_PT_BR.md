@@ -327,6 +327,14 @@ As extensões abaixo são mantidas e publicadas de forma independente por autore
 
 ## Registro de alterações
 
+### v2.21.0-beta.17
+
+**Novidades**
+- **subagents** Adicionadas opções (desativadas por padrão) para liberar todos os modelos ativos do seletor da conta para subagentes nativos e fluxos de trabalho e personalizar os níveis `flash_lite`, `flash` e `pro` usando sua cota integrada
+
+**Correções**
+- **models** Unificados os nomes antigos "Gemini 4 X" e atuais "Gemini X" em um único modelo no Resumo, Solicitações, Preços e filtros (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Novidades**
@@ -347,6 +355,9 @@ As extensões abaixo são mantidas e publicadas de forma independente por autore
 - **accounts** Aplicação da mesma correspondência às travas de contas gratuitas e verificação de modelos suportados (PR #762)
 - **hooks** Desativação automática do hook de despertar quando os subagentes externos estão desativados, evitando abrir processos Node extras em chamadas MCP comuns (#757)
 - **i18n** Compatibilidade com os rótulos oficiais multilíngues de tempo de trabalho e ocultação do subtítulo do computador local na barra lateral do Antigravity 2.42.0
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ As extensões abaixo são mantidas e publicadas de forma independente por autore
 - **preview** Correção de falha na pré-visualização Office quando atributos contêm `>` sem escape (PR #730)
 - **wsl** Correção da leitura de montagens WSL quando não há delimitador após a raiz da unidade (PR #737)
 - **update** Correção da comparação de versões para não aceitar strings inválidas (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 

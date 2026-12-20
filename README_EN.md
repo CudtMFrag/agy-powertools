@@ -327,6 +327,14 @@ The extensions below are maintained and published independently by community aut
 
 ## Changelog
 
+### v2.21.0-beta.17
+
+**Features**
+- **subagents** Add opt-in settings (off by default) to expose all enabled account dropdown models to native subagents and workflows and customize `flash_lite`, `flash`, and `pro` tier mappings using built-in Antigravity quota
+
+**Bug Fixes**
+- **models** Merge legacy "Gemini 4 X" and current "Gemini X" model names into one canonical entry across Overview, Requests, Pricing, and filters (#771, PR #775)
+
 ### v2.21.0-beta.16
 
 **Features**
@@ -347,6 +355,9 @@ The extensions below are maintained and published independently by community aut
 - **accounts** Apply the same non-4 Gemini element model matching to free-tier guards and account model capability checks (PR #762)
 - **hooks** Disable the external wakeup hook whenever External Subagents is turned off so ordinary MCP tool calls avoid spawning an extra Node process (#757)
 - **i18n** Support Antigravity 2.42.0 official localized "Worked for" duration labels and local machine sidebar subtitles across languages
+
+<details>
+<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
@@ -370,9 +381,6 @@ The extensions below are maintained and published independently by community aut
 - **preview** Fix Office document preview failing when quoted document attributes contain unescaped `>` characters (PR #730)
 - **wsl** Fix WSL drive mount parsing misreading drive roots when no option delimiter follows (PR #737)
 - **update** Fix version comparisons treating invalid version strings as valid ordering matches (PR #736)
-
-<details>
-<summary>v2.21.0-beta.13 / v2.20.0</summary>
 
 ### v2.21.0-beta.13
 
