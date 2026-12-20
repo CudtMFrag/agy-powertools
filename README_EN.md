@@ -327,6 +327,20 @@ The extensions below are maintained and published independently by community aut
 
 ## Changelog
 
+### v2.21.0-beta.18
+
+**Features**
+- **remote-control** Add live context ring, generation speed, TTFT, Overview turn details, task progress, and subagent stats for single-window Remote Control (`rc~`) conversations without SSH setup (#777)
+- **subagents** Show active and waiting external subagents inline in the single-row composer header with one-click jump to live output, and keep the composer working beam active (amber while waiting) (#772, #778)
+- **context** Add a 400K preset to the default Context Target setting and per-conversation switcher (#780)
+
+**Bug Fixes**
+- **remote-control** Fix sidebar beam, composer beam, hover preview, prefetch, branching, and draft scoping breaking on tilde-delimited Remote Control (`rc~`) conversation IDs (PR #776)
+- **sidebar** Reduce rendering work and cache sidebar monitor state to cut idle CPU and GPU usage when running beams and the monitor group are enabled (#785)
+- **install** Allow installing and updating on Windows when the user profile path is a directory junction or symlink pointing to a real non-ASCII home folder (#779)
+- **wsl** Fix WSL2 debug port discovery failing when the Windows username contains non-ASCII characters (PR #781)
+- **i18n** Add accurate static translations for "Message from parent agent" across all 13 languages (#784)
+
 ### v2.21.0-beta.17
 
 **Features**
@@ -347,6 +361,9 @@ The extensions below are maintained and published independently by community aut
 - **pricing** Harden Google AI Studio pricing page parsing by filtering non-chat models and stripping inline storage prices (PR #765)
 - **webdav** Fix saving WebDAV passwords under WSL so it uses Windows Credential Manager instead of failing (#767, PR #769)
 
+<details>
+<summary>v2.21.0-beta.15 / v2.20.0</summary>
+
 ### v2.21.0-beta.15
 
 **Bug Fixes**
@@ -355,9 +372,6 @@ The extensions below are maintained and published independently by community aut
 - **accounts** Apply the same non-4 Gemini element model matching to free-tier guards and account model capability checks (PR #762)
 - **hooks** Disable the external wakeup hook whenever External Subagents is turned off so ordinary MCP tool calls avoid spawning an extra Node process (#757)
 - **i18n** Support Antigravity 2.42.0 official localized "Worked for" duration labels and local machine sidebar subtitles across languages
-
-<details>
-<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 

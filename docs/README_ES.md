@@ -327,6 +327,20 @@ Las extensiones siguientes son mantenidas y publicadas de forma independiente po
 
 ## Registro de cambios
 
+### v2.21.0-beta.18
+
+**Novedades**
+- **remote-control** Telemetría en vivo para conversaciones Remote Control (`rc~`) en ventana única sin configurar SSH: anillo de contexto, velocidad, TTFT, detalles por turno, progreso y estadísticas de subagentes (#777)
+- **subagents** Mostrar subagentes externos activos o esperando respuesta en la barra superior de una sola línea del cuadro de entrada con acceso directo a la salida en vivo y sincronización del haz de actividad (#772, #778)
+- **context** Nuevo nivel 400K en el ajuste de Objetivo de contexto y en el selector por conversación (#780)
+
+**Correcciones**
+- **remote-control** Corregir fallos en el haz lateral, haz del cuadro de entrada, vista previa al pasar el cursor, precarga, bifurcación y borradores en IDs Remote Control (`rc~`) con virgulilla (PR #776)
+- **sidebar** Optimizar el renderizado y la caché de estado del haz lateral y del grupo de monitoreo para reducir notablemente el uso de CPU y GPU (#785)
+- **install** Permitir instalar y actualizar en Windows cuando el perfil de usuario es una unión o enlace simbólico a una carpeta real con caracteres no ASCII (#779)
+- **wsl** Corregir la detección del puerto de depuración en WSL2 cuando el nombre de usuario de Windows contiene caracteres no ASCII (PR #781)
+- **i18n** Corregir la traducción estática de «Message from parent agent» en los 13 idiomas (#784)
+
 ### v2.21.0-beta.17
 
 **Novedades**
@@ -347,6 +361,9 @@ Las extensiones siguientes son mantenidas y publicadas de forma independiente po
 - **pricing** Se reforzó el análisis de la página de precios de Google AI Studio filtrando modelos ajenos al chat y precios de almacenamiento en línea (PR #765)
 - **webdav** Se corrigió el guardado de contraseñas WebDAV en WSL para usar correctamente el Administrador de credenciales de Windows (#767, PR #769)
 
+<details>
+<summary>v2.21.0-beta.15 / v2.20.0</summary>
+
 ### v2.21.0-beta.15
 
 **Correcciones**
@@ -355,9 +372,6 @@ Las extensiones siguientes son mantenidas y publicadas de forma independiente po
 - **accounts** Aplicación de la misma correspondencia a los controles de nivel gratuito y compatibilidad de modelos por cuenta (PR #762)
 - **hooks** Desactivación automática del gancho de activación cuando los subagentes externos están apagados para evitar iniciar Node en llamadas MCP normales (#757)
 - **i18n** Compatibilidad con las etiquetas oficiales multilingües de Antigravity 2.42.0 para duración de trabajo y ocultación del equipo local en la barra lateral
-
-<details>
-<summary>v2.21.0-beta.14 / v2.20.0</summary>
 
 ### v2.21.0-beta.14
 
