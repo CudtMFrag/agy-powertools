@@ -327,6 +327,11 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 
 ## Changelog
 
+### v2.21.0-beta.19
+
+**Fehlerbehebungen**
+- **codex** Fehlerhafte `(+0 -0)`-Anzeige bei Dateiänderungen durch Codex-Sub-Agenten behoben: echte hinzugefügte/entfernte Zeilen und Diffs werden aus lokalen Sitzungsprotokollen gelesen, ohne Werte wird stattdessen die Änderungsart angezeigt
+
 ### v2.21.0-beta.18
 
 **Neue Funktionen**
@@ -349,6 +354,9 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 **Fehlerbehebungen**
 - **models** Ältere „Gemini 4 X“- und aktuelle „Gemini X“-Modellnamen in Übersicht, Anfragen, Preisen und Filtern zu einem gemeinsamen Eintrag zusammengeführt (#771, PR #775)
 
+<details>
+<summary>v2.21.0-beta.16 / v2.20.0</summary>
+
 ### v2.21.0-beta.16
 
 **Neue Funktionen**
@@ -360,9 +368,6 @@ Die folgenden Erweiterungen werden unabhängig von Community-Autoren gepflegt un
 **Fehlerbehebungen**
 - **pricing** Auswertung der Google AI Studio Preisseite gehärtet, indem Nicht-Chat-Modelle gefiltert und Inline-Speicherpreise entfernt werden (PR #765)
 - **webdav** Speichern von WebDAV-Passwörtern unter WSL behoben, sodass die Windows-Anmeldeinformationsverwaltung korrekt genutzt wird (#767, PR #769)
-
-<details>
-<summary>v2.21.0-beta.15 / v2.20.0</summary>
 
 ### v2.21.0-beta.15
 
